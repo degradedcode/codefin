@@ -284,6 +284,15 @@ h1, h2, h3, h4, h5, h6,
     box-shadow: none !important;
 }
 
+/* All card overlay buttons (play, check, heart, more): clear the inner layers that draw the dark disc.
+   The button's own background, which is the ring, is left alone. */
+.card .cardOverlayButton::before,
+.card .cardOverlayButton::after,
+.card .cardOverlayButton > *:not(.cardOverlayButtonIcon) {
+    background: transparent !important;
+    box-shadow: none !important;
+}
+
 /* ===== Progress ===== */
 
 .itemProgressBar {
