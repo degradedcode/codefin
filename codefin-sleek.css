@@ -64,6 +64,16 @@ body {
     overflow: hidden !important;
 }
 
+/* Every page: the outer AppBar draws nothing, so the inner bar's frame isn't doubled */
+.MuiAppBar-root {
+    background: transparent !important;
+    background-image: none !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+}
+
 /* Player: the transparent outer AppBar gets no background, border or padding,
    so only the inner bar (which auto-hides) is visible while video plays */
 .transparentDocument .MuiAppBar-root,
@@ -106,6 +116,13 @@ header.MuiAppBar-root:empty {
 /* Push page content below the floating top bar (pages are absolutely positioned) */
 .mainAnimatedPage {
     top: 80px !important;
+}
+
+/* Phones: the header wraps to two rows, so start the page below it */
+@media (max-width: 768px) {
+    .mainAnimatedPage {
+        top: 190px !important;
+    }
 }
 
 /* Library pills (Shows, Movies, ...): faint logo-gradient wash */
