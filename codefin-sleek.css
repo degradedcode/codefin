@@ -64,6 +64,16 @@ body {
     overflow: hidden !important;
 }
 
+/* Every page: the outer AppBar draws nothing, so the inner bar's frame isn't doubled */
+.MuiAppBar-root {
+    background: transparent !important;
+    background-image: none !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+}
+
 /* Player: the transparent outer AppBar gets no background, border or padding,
    so only the inner bar (which auto-hides) is visible while video plays */
 .transparentDocument .MuiAppBar-root,
