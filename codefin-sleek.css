@@ -108,6 +108,13 @@ header.MuiAppBar-root:empty {
     top: 80px !important;
 }
 
+/* Phones: the header wraps to two rows, so start the page below it */
+@media (max-width: 768px) {
+    .mainAnimatedPage {
+        top: 190px !important;
+    }
+}
+
 /* Library pills (Shows, Movies, ...): faint logo-gradient wash */
 .emby-button.homeLibraryButton,
 .raised.homeLibraryButton {
